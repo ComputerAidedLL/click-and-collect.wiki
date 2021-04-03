@@ -1,6 +1,6 @@
 # Roadmap
 
-* [ ] Coq/Yalla export
+* [ ] [Coq](https://github.com/coq/coq)/[Yalla](https://github.com/olaure01/yalla) export
 * [ ] LaTeX export
 * [ ] add cut rule ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12))
 
