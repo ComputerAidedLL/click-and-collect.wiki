@@ -19,11 +19,12 @@
 * [!(A&amp;B) ⊢ !A⊗!B](https://click-and-collect.linear-logic.org/?s=%21%28A%26B%29+%E2%8A%A2+%21A%E2%8A%97%21B)
 * [!A⊗!B ⊢ !(A&amp;B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%97%21B%E2%8A%A2%21%28A%26B%29)
 * [A⊗(A⊸A) ⊢ A⊗!(A⊸A)](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97%28A%E2%8A%B8A%29+%E2%8A%A2+A%E2%8A%97%21%28A%E2%8A%B8A%29)
+* [!(!A⊸B), !(!B⊸C) ⊢ !A⊸C](https://click-and-collect.linear-logic.org/?s=%21%28%21A%E2%8A%B8B%29%2C+%21%28%21B%E2%8A%B8C%29+%E2%8A%A2+%21A%E2%8A%B8C)
 * [((A⊸R)⊸R)⊗((B⊸R)⊸R) ⊢ ((A⊗B)⊸R)⊸R](https://click-and-collect.linear-logic.org/?s=%28%28A%E2%8A%B8R%29%E2%8A%B8R%29%E2%8A%97%28%28B%E2%8A%B8R%29%E2%8A%B8R%29+%E2%8A%A2+%28%28A%E2%8A%97B%29%E2%8A%B8R%29%E2%8A%B8R)
 * [((A⊸R)⊸R)⊕((B⊸R)⊸R) ⊢ ((A⊕B)⊸R)⊸R](https://click-and-collect.linear-logic.org/?s=%28%28A%E2%8A%B8R%29%E2%8A%B8R%29%E2%8A%95%28%28B%E2%8A%B8R%29%E2%8A%B8R%29+%E2%8A%A2+%28%28A%E2%8A%95B%29%E2%8A%B8R%29%E2%8A%B8R)
 * [((A⊸?B)⊸A)⊸?A](https://click-and-collect.linear-logic.org/?s=%28%28A%E2%8A%B8%3FB%29%E2%8A%B8A%29%E2%8A%B8%3FA)
 * [!(A⅋B)⊸(?!?A⅋?!?B)](https://click-and-collect.linear-logic.org/?s=%21%28A%E2%85%8BB%29%E2%8A%B8%28%3F%21%3FA%E2%85%8B%3F%21%3FB%29)
 * [((((0⊸1)⊸1)⊸0)⊸0)⊸1](https://click-and-collect.linear-logic.org/?s=%28%28%28%280%E2%8A%B81%29%E2%8A%B81%29%E2%8A%B80%29%E2%8A%B8+0%29%E2%8A%B81)
-* [(((X⊗⊤)&(Y⊗⊤))⊸0)⊸((X⊸X')⊕(Y⊸Y'))](https://click-and-collect.linear-logic.org/?s=%28%28%28X%E2%8A%97%E2%8A%A4%29%26%28Y%E2%8A%97%E2%8A%A4%29%29%E2%8A%B80%29%E2%8A%B8%28%28X%E2%8A%B8X%27%29%E2%8A%95%28Y%E2%8A%B8Y%27%29%29)
+* [(((A⊗⊤)&(B⊗⊤))⊸0)⊸((A⊸A')⊕(B⊸B'))](https://click-and-collect.linear-logic.org/?s=%28%28%28A%E2%8A%97%E2%8A%A4%29%26%28B%E2%8A%97%E2%8A%A4%29%29%E2%8A%B80%29%E2%8A%B8%28%28A%E2%8A%B8A%27%29%E2%8A%95%28B%E2%8A%B8B%27%29%29)
 
 
