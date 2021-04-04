@@ -2,7 +2,12 @@
 
 * [ ] [Coq](https://github.com/coq/coq)/[Yalla](https://github.com/olaure01/yalla) export
 * [ ] LaTeX export
+* [ ] call to an [automatic prover](https://github.com/wujuihsuan2016/LL_prover)
 * [ ] add cut rule ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12))
+* [ ] cyclic linear logic (exchange restricted to circular shifts)
+* [ ] explicit exchange rule (with colored backgrounds to follow instances of formulas) ([issue #11](https://github.com/etiennecallies/click-and-collect/issues/11))
+* [ ] formula naming through (possibly recursive) equations `Φ ::= (A ⊗ A) ⊸ (A ⊗ A)` (with click on name to unfold in proofs)
+* [ ] back edges for regular proofs
 
 # Examples
 
