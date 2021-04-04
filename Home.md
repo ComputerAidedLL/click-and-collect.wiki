@@ -8,6 +8,7 @@
 * [ ] explicit exchange rule (with colored backgrounds to follow instances of formulas) ([issue #11](https://github.com/etiennecallies/click-and-collect/issues/11))
 * [ ] formula naming through (possibly recursive) equations `Φ ::= (A ⊗ A) ⊸ (A ⊗ A)` (with click on name to unfold in proofs)
 * [ ] back edges for regular proofs
+* [ ] mix rules
 
 # Examples
 
