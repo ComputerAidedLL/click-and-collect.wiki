@@ -1,13 +1,29 @@
 # Roadmap
 
+## Ongoing work
+
 * [ ] [Coq](https://github.com/coq/coq)/[Yalla](https://github.com/olaure01/yalla) export
 * [ ] LaTeX export
-* [ ] call to an [automated prover](https://github.com/wujuihsuan2016/LL_prover)
+* [ ] call to an [automated prover](https://github.com/wujuihsuan2016/LL_prover) (this includes some proof import)
 * [ ] add cut rule ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12))
 * [ ] cyclic linear logic (exchange restricted to circular shifts)
 * [ ] explicit exchange rule (with colored backgrounds to follow instances of formulas) ([issue #11](https://github.com/etiennecallies/click-and-collect/issues/11))
-* [ ] formula naming through (possibly recursive) equations `Φ ::= (A ⊗ A) ⊸ (A ⊗ A)` (with click on name to unfold in proofs)
+* [ ] formula naming through (possibly recursive) equations (with click on name to unfold a definition inside a proof)
+    ```
+    𝔹 ::= (A ⊗ A) ⊸ (A ⊗ A)
+    ℕ ::= !(A ⊸ A) ⊸ !(A ⊸ A)
+    o ::= !o ⊸ o
+    ```
+
+## Other directions
+
+* [ ] two-sided sequent calculus
+* [ ] intuitionistic linear logic
+* [ ] quantifiers ([issue #16](https://github.com/etiennecallies/click-and-collect/issues/16))
+* [ ] contexts as first-class objects ([issue #13](https://github.com/etiennecallies/click-and-collect/issues/13))
+* [ ] additional tool for proof transformations (cut elimination, axiom expansion, reversing, focusing, etc.) ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12))
 * [ ] back edges for regular proofs
+* [ ] fixed-point connectives in formulas
 * [ ] mix rules
 
 # Examples
@@ -21,6 +37,7 @@
 * [!A⊗!B ⊢ !(A⊗B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%97%21B+%E2%8A%A2+%21%28A%E2%8A%97B%29)
 * [A⊗(A⊸A) ⊢ A⊗!(A⊸A)](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97%28A%E2%8A%B8A%29+%E2%8A%A2+A%E2%8A%97%21%28A%E2%8A%B8A%29)
 * [!(!A⊸B), !(!B⊸C) ⊢ !A⊸C](https://click-and-collect.linear-logic.org/?s=%21%28%21A%E2%8A%B8B%29%2C+%21%28%21B%E2%8A%B8C%29+%E2%8A%A2+%21A%E2%8A%B8C)
+* [!(A⊸A)⊸!(A⊸A)](https://click-and-collect.linear-logic.org/?s=%21%28A%E2%8A%B8A%29%E2%8A%B8%21%28A%E2%8A%B8A%29)
 * [((A⊸R)⊸R)⊗((B⊸R)⊸R) ⊢ ((A⊗B)⊸R)⊸R](https://click-and-collect.linear-logic.org/?s=%28%28A%E2%8A%B8R%29%E2%8A%B8R%29%E2%8A%97%28%28B%E2%8A%B8R%29%E2%8A%B8R%29+%E2%8A%A2+%28%28A%E2%8A%97B%29%E2%8A%B8R%29%E2%8A%B8R)
 * [((A⊸R)⊸R)⊕((B⊸R)⊸R) ⊢ ((A⊕B)⊸R)⊸R](https://click-and-collect.linear-logic.org/?s=%28%28A%E2%8A%B8R%29%E2%8A%B8R%29%E2%8A%95%28%28B%E2%8A%B8R%29%E2%8A%B8R%29+%E2%8A%A2+%28%28A%E2%8A%95B%29%E2%8A%B8R%29%E2%8A%B8R)
 * [((A⊸?B)⊸A)⊸?A](https://click-and-collect.linear-logic.org/?s=%28%28A%E2%8A%B8%3FB%29%E2%8A%B8A%29%E2%8A%B8%3FA)
