@@ -24,7 +24,7 @@
 * [ ] additional tool for proof transformations (cut elimination, axiom expansion, reversing, focusing, etc.) ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12))
 * [ ] back edges for regular proofs
 * [ ] fixed-point connectives in formulas
-* [ ] mix rules
+* [ ] mix rules (note mix<sub>2</sub> can be faithfully simulated by adding `?(⊥⊗⊥)` in the context, and similarly for mix<sub>0</sub> with `?1`)
 
 # Examples
 
