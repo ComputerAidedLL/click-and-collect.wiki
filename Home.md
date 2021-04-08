@@ -25,6 +25,7 @@
 * [ ] back edges for regular proofs
 * [ ] fixed-point connectives in formulas
 * [ ] mix rules (note mix<sub>2</sub> can be faithfully simulated by adding `?(⊥⊗⊥)` in the context, and similarly for mix<sub>0</sub> with `?1`)
+* [ ] export to proof-nets
 
 # Examples
 
