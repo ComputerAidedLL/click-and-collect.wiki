@@ -2,7 +2,7 @@
 
 ## Ongoing work
 
-* [ ] [Coq](https://github.com/coq/coq)/[Yalla](https://github.com/olaure01/yalla) export
+* [X] [Coq](https://github.com/coq/coq)/[Yalla](https://github.com/olaure01/yalla) export
 * [ ] LaTeX export
 * [ ] call to an [automated prover](https://github.com/wujuihsuan2016/LL_prover) (this includes some proof import)
 * [ ] add cut rule ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12))
