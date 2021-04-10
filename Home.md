@@ -19,6 +19,7 @@
 * [ ] two-sided sequent calculus
 * [ ] intuitionistic linear logic
 * [ ] quantifiers ([issue #16](https://github.com/etiennecallies/click-and-collect/issues/16))
+* [ ] auto-reverse mode: automatically apply reversible rules
 * [ ] contexts as first-class objects ([issue #13](https://github.com/etiennecallies/click-and-collect/issues/13))
 * [ ] cyclic linear logic (exchange restricted to circular shifts, requires to modify the definition of dual of a formula)
 * [ ] additional tool for proof transformations (cut elimination, axiom expansion, reversing, focusing, substitution, etc.) ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12))
