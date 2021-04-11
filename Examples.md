@@ -4,13 +4,19 @@
 
 * [A⊗B ⊢ B⊗A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97B+%E2%8A%A2+B%E2%8A%97A) (commutativity)
 * [(A⊗B)⊗C ⊢ A⊗(B⊗C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%8A%97B%29%E2%8A%97C+%E2%8A%A2+A%E2%8A%97%28B%E2%8A%97C%29) (associativity)
-* [A⊗(B⊸C) ⊢ B⊸(A⊗C)](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97%28B%E2%8A%B8C%29+%E2%8A%A2+B%E2%8A%B8%28A%E2%8A%97C%29) (linear distributivity)
+* [A⊗(B⊗C) ⊢ (A⊗B)⊗C](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97%28B%E2%8A%97C%29+%E2%8A%A2+%28A%E2%8A%97B%29%E2%8A%97C) (associativity)
+* [A ⊢ A⊗1](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%E2%8A%971) (unit)
+* [A⊗1 ⊢ A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%971+%E2%8A%A2+A) (unit)
+* [(A⊸B)⊗C ⊢ A⊸(B⊗C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%8A%B8B%29%E2%8A%97C+%E2%8A%A2+A%E2%8A%B8%28B%E2%8A%97C%29) ≈ [(A⅋B)⊗C ⊢ A⅋(B⊗C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%85%8BB%29%E2%8A%97C+%E2%8A%A2+A%E2%85%8B%28B%E2%8A%97C%29) (linear distributivity)
 
 ## Additives
 
 ## Multiplicative-Additive Interactions
 
 * [A⊗(B⊕C) ⊢ (A⊗B)⊕(A⊗C)](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97%28B%E2%8A%95C%29+%E2%8A%A2+%28A%E2%8A%97B%29%E2%8A%95%28A%E2%8A%97C%29) (distributivity)
+* [(A⊗B)⊕(A⊗C) ⊢ A⊗(B⊕C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%8A%97B%29%E2%8A%95%28A%E2%8A%97C%29+%E2%8A%A2+A%E2%8A%97%28B%E2%8A%95C%29) (distributivity)
+* [A⊗0 ⊢ 0](https://click-and-collect.linear-logic.org/?s=A%E2%8A%970+%E2%8A%A2+0) (absorption)
+* [0 ⊢ A⊗0](https://click-and-collect.linear-logic.org/?s=0+%E2%8A%A2+A%E2%8A%970) (absorption)
 
 ## Exponential-Multiplicative Interactions
 
@@ -19,7 +25,7 @@
 ## Exponential-Multiplicative-Additive Interactions
 
 * [!(A&amp;B) ⊢ !A⊗!B](https://click-and-collect.linear-logic.org/?s=%21%28A%26B%29+%E2%8A%A2+%21A%E2%8A%97%21B) ≈ [?A⅋?B ⊢ ?(A⊕B)](https://click-and-collect.linear-logic.org/?s=%3FA%E2%85%8B%3FB+%E2%8A%A2+%3F%28A%E2%8A%95B%29) (exponential isomorphism)
-* [!A⊗!B ⊢ !(A&amp;B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%97%21B%E2%8A%A2%21%28A%26B%29) (exponential isomorphism)
+* [!A⊗!B ⊢ !(A&amp;B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%97%21B%E2%8A%A2%21%28A%26B%29) ≈ [?(A⊕B) ⊢ ?A⅋?B](https://click-and-collect.linear-logic.org/?s=%3F%28A%E2%8A%95B%29+%E2%8A%A2+%3FA%E2%85%8B%3FB) (exponential isomorphism)
 
 # Datatypes
 
