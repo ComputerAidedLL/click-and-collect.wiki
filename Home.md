@@ -4,7 +4,7 @@
 
 * [X] [Coq](https://github.com/coq/coq)/[Yalla](https://github.com/olaure01/yalla) export
 * [ ] LaTeX and image export
-* [ ] call to an [automated prover](https://github.com/wujuihsuan2016/LL_prover) (this includes some proof import)
+* [ ] user call to an [automated prover](https://github.com/wujuihsuan2016/LL_prover) (this includes some proof import)
 * [ ] add cut rule ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12))
 * [ ] explicit exchange rule (with colored backgrounds to follow instances of formulas) ([issue #11](https://github.com/etiennecallies/click-and-collect/issues/11))
 * [ ] formula naming through (possibly recursive) equations (with click on name to unfold a definition inside a proof)
@@ -20,6 +20,7 @@
 * [ ] intuitionistic linear logic
 * [ ] quantifiers ([issue #16](https://github.com/etiennecallies/click-and-collect/issues/16))
 * [ ] auto-reverse mode: automatically apply reversible rules
+* [ ] automatic detection of non-provable sequents (by call to sufficient conditions and to an automated prover)
 * [ ] contexts as first-class objects ([issue #13](https://github.com/etiennecallies/click-and-collect/issues/13))
 * [ ] cyclic linear logic (exchange restricted to circular shifts, requires to modify the definition of dual of a formula)
 * [ ] additional tool for proof transformations (cut elimination, axiom expansion, reversing, focusing, substitution, etc.) ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12))
