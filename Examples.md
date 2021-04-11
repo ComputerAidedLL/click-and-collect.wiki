@@ -14,12 +14,21 @@
 ## Additives
 
 * [A&amp;B ⊢ B&amp;A](https://click-and-collect.linear-logic.org/?s=A%26B+%E2%8A%A2+B%26A) ≈ [A⊕B ⊢ B⊕A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%95B+%E2%8A%A2+B%E2%8A%95A) (commutativity)
-* [(A&amp;B)&amp;C ⊢ A&amp;(B&amp;C)](https://click-and-collect.linear-logic.org/?s=%28A%26B%29%26C+%E2%8A%A2+A%26%28B%26C%29) (associativity)
-* [A&amp;(B&amp;C) ⊢ (A&amp;B)&amp;C](https://click-and-collect.linear-logic.org/?s=A%26%28B%26C%29+%E2%8A%A2+%28A%26B%29%26C) (associativity)
+* [(A&amp;B)&amp;C ⊢ A&amp;(B&amp;C)](https://click-and-collect.linear-logic.org/?s=%28A%26B%29%26C+%E2%8A%A2+A%26%28B%26C%29) ≈ [A⊕(B⊕C) ⊢ (A⊕B)⊕C](https://click-and-collect.linear-logic.org/?s=A%E2%8A%95%28B%E2%8A%95C%29+%E2%8A%A2+%28A%E2%8A%95B%29%E2%8A%95C) (associativity)
+* [A&amp;(B&amp;C) ⊢ (A&amp;B)&amp;C](https://click-and-collect.linear-logic.org/?s=A%26%28B%26C%29+%E2%8A%A2+%28A%26B%29%26C) ≈ [(A⊕B)⊕C ⊢ A⊕(B⊕C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%8A%95B%29%E2%8A%95C+%E2%8A%A2+A%E2%8A%95%28B%E2%8A%95C%29) (associativity)
 * [A ⊢ A&amp;⊤](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%26%E2%8A%A4) ≈ [A⊕0 ⊢ A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%950+%E2%8A%A2+A) (unit)
 * [A&amp;⊤ ⊢ A](https://click-and-collect.linear-logic.org/?s=A%26%E2%8A%A4+%E2%8A%A2+A) ≈ [A ⊢ A⊕0](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%E2%8A%950) (unit)
-* [A ⊢ A&amp;A](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%26A) (idempotency)
-* [A&amp;A ⊢ A](https://click-and-collect.linear-logic.org/?s=A%26A+%E2%8A%A2+A) (idempotency)
+* [A ⊢ A&amp;A](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%26A) ≈ [A⊕A ⊢ A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%95A+%E2%8A%A2+A) (idempotency)
+* [A&amp;A ⊢ A](https://click-and-collect.linear-logic.org/?s=A%26A+%E2%8A%A2+A) ≈ [A ⊢ A⊕A](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%E2%8A%95A) (idempotency)
+* [A ⊢ ⊤](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+%E2%8A%A4) ≈ [0 ⊢ A](https://click-and-collect.linear-logic.org/?s=0+%E2%8A%A2+A) (terminal / initial)
+
+## Exponentials
+
+* [!A ⊢ A](https://click-and-collect.linear-logic.org/?s=%21A+%E2%8A%A2+A) (dereliction)
+* [!A ⊢ !!A](https://click-and-collect.linear-logic.org/?s=%21A+%E2%8A%A2+%21%21A) (digging)
+* [!A ⊢ !?!A](https://click-and-collect.linear-logic.org/?s=%21A+%E2%8A%A2+%21%3F%21A)
+* [!?!A ⊢ !?A](https://click-and-collect.linear-logic.org/?s=%21%3F%21A+%E2%8A%A2+%21%3FA)
+* [!?!A ⊢ ?!A](https://click-and-collect.linear-logic.org/?s=%21%3F%21A+%E2%8A%A2+%3F%21A)
 
 ## Multiplicative-Additive Interactions
 
@@ -30,6 +39,8 @@
 
 ## Exponential-Multiplicative Interactions
 
+* [!A ⊢ !A⊗!A](https://click-and-collect.linear-logic.org/?s=%21A+%E2%8A%A2+%21A%E2%8A%97%21A) (contraction)
+* [!A ⊢ 1](https://click-and-collect.linear-logic.org/?s=%21A+%E2%8A%A2+1) (weakening)
 * [!A⊗!B ⊢ !(A⊗B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%97%21B+%E2%8A%A2+%21%28A%E2%8A%97B%29) (monoidality)
 * [!1 ⊢ 1](https://click-and-collect.linear-logic.org/?s=%211+%E2%8A%A2+1) (unit monoidality)
 
