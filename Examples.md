@@ -2,14 +2,24 @@
 
 ## Multiplicatives
 
-* [A⊗B ⊢ B⊗A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97B+%E2%8A%A2+B%E2%8A%97A) (commutativity)
+* [A⊗B ⊢ B⊗A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97B+%E2%8A%A2+B%E2%8A%97A) ≈ [A⅋B ⊢ B⅋A](https://click-and-collect.linear-logic.org/?s=A%E2%85%8BB+%E2%8A%A2+B%E2%85%8BA) (commutativity)
 * [(A⊗B)⊗C ⊢ A⊗(B⊗C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%8A%97B%29%E2%8A%97C+%E2%8A%A2+A%E2%8A%97%28B%E2%8A%97C%29) (associativity)
 * [A⊗(B⊗C) ⊢ (A⊗B)⊗C](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97%28B%E2%8A%97C%29+%E2%8A%A2+%28A%E2%8A%97B%29%E2%8A%97C) (associativity)
-* [A ⊢ A⊗1](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%E2%8A%971) (unit)
-* [A⊗1 ⊢ A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%971+%E2%8A%A2+A) (unit)
+* [A ⊢ A⊗1](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%E2%8A%971) ≈ [A⅋⊥ ⊢ A](https://click-and-collect.linear-logic.org/?s=A%E2%85%8B%E2%8A%A5+%E2%8A%A2+A) (unit)
+* [A⊗1 ⊢ A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%971+%E2%8A%A2+A) ≈ [A ⊢ A⅋⊥](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%E2%85%8B%E2%8A%A5) (unit)
 * [(A⊸B)⊗C ⊢ A⊸(B⊗C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%8A%B8B%29%E2%8A%97C+%E2%8A%A2+A%E2%8A%B8%28B%E2%8A%97C%29) ≈ [(A⅋B)⊗C ⊢ A⅋(B⊗C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%85%8BB%29%E2%8A%97C+%E2%8A%A2+A%E2%85%8B%28B%E2%8A%97C%29) (linear distributivity)
+* [A⊸A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%B8A) ≈ [A<sup>⊥</sup>⅋A](https://click-and-collect.linear-logic.org/?s=A%5E%E2%85%8BA) (identity)
+* [A⊸B, B⊸C ⊢ A⊸C](https://click-and-collect.linear-logic.org/?s=A%E2%8A%B8B%2C+B%E2%8A%B8C+%E2%8A%A2+A%E2%8A%B8C) (composition)
 
 ## Additives
+
+* [A&amp;B ⊢ B&amp;A](https://click-and-collect.linear-logic.org/?s=A%26B+%E2%8A%A2+B%26A) ≈ [A⊕B ⊢ B⊕A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%95B+%E2%8A%A2+B%E2%8A%95A) (commutativity)
+* [(A&amp;B)&amp;C ⊢ A&amp;(B&amp;C)](https://click-and-collect.linear-logic.org/?s=%28A%26B%29%26C+%E2%8A%A2+A%26%28B%26C%29) (associativity)
+* [A&amp;(B&amp;C) ⊢ (A&amp;B)&amp;C](https://click-and-collect.linear-logic.org/?s=A%26%28B%26C%29+%E2%8A%A2+%28A%26B%29%26C) (associativity)
+* [A ⊢ A&amp;⊤](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%26%E2%8A%A4) ≈ [A⊕0 ⊢ A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%950+%E2%8A%A2+A) (unit)
+* [A&amp;⊤ ⊢ A](https://click-and-collect.linear-logic.org/?s=A%26%E2%8A%A4+%E2%8A%A2+A) ≈ [A ⊢ A⊕0](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%E2%8A%950) (unit)
+* [A ⊢ A&amp;A](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%26A) (idempotency)
+* [A&amp;A ⊢ A](https://click-and-collect.linear-logic.org/?s=A%26A+%E2%8A%A2+A) (idempotency)
 
 ## Multiplicative-Additive Interactions
 
@@ -21,17 +31,21 @@
 ## Exponential-Multiplicative Interactions
 
 * [!A⊗!B ⊢ !(A⊗B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%97%21B+%E2%8A%A2+%21%28A%E2%8A%97B%29) (monoidality)
+* [!1 ⊢ 1](https://click-and-collect.linear-logic.org/?s=%211+%E2%8A%A2+1) (unit monoidality)
 
 ## Exponential-Multiplicative-Additive Interactions
 
 * [!(A&amp;B) ⊢ !A⊗!B](https://click-and-collect.linear-logic.org/?s=%21%28A%26B%29+%E2%8A%A2+%21A%E2%8A%97%21B) ≈ [?A⅋?B ⊢ ?(A⊕B)](https://click-and-collect.linear-logic.org/?s=%3FA%E2%85%8B%3FB+%E2%8A%A2+%3F%28A%E2%8A%95B%29) (exponential isomorphism)
 * [!A⊗!B ⊢ !(A&amp;B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%97%21B%E2%8A%A2%21%28A%26B%29) ≈ [?(A⊕B) ⊢ ?A⅋?B](https://click-and-collect.linear-logic.org/?s=%3F%28A%E2%8A%95B%29+%E2%8A%A2+%3FA%E2%85%8B%3FB) (exponential isomorphism)
+* [!⊤ ⊢ 1](https://click-and-collect.linear-logic.org/?s=%21%E2%8A%A4+%E2%8A%A2+1) ≈ [⊥ ⊢ ?0](https://click-and-collect.linear-logic.org/?s=%E2%8A%A5+%E2%8A%A2+%3F0) (unit exponential isomorphism)
+* [1 ⊢ !⊤](https://click-and-collect.linear-logic.org/?s=1+%E2%8A%A2+%21%E2%8A%A4) ≈ [?0 ⊢ ⊥](https://click-and-collect.linear-logic.org/?s=%3F0+%E2%8A%A2+%E2%8A%A5) (unit exponential isomorphism)
 
 # Datatypes
 
 ## Booleans
 
-* [A⊗A⊸A⊗A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97A%E2%8A%B8A%E2%8A%97A)
+* [A⊗A⊸A⊗A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97A%E2%8A%B8A%E2%8A%97A) (multiplicative Booleans)
+* [1⊕1](https://click-and-collect.linear-logic.org/?s=1%E2%8A%951) (additive Booleans)
 
 ## Church Natural Numbers
 
@@ -41,10 +55,12 @@
 
 ## Decorations
 
+* [A⊸!B⊸A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%B8%21B%E2%8A%B8A) (K combinator)
 * [((A⊸?B)⊸A)⊸?A](https://click-and-collect.linear-logic.org/?s=%28%28A%E2%8A%B8%3FB%29%E2%8A%B8A%29%E2%8A%B8%3FA) (Peirce's law)
 
 ## Girard's Encodings
 
+* [!A⊸!B⊸A](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%B8%21B%E2%8A%B8A) (K combinator)
 * [!(!A⊸B), !(!B⊸C) ⊢ !A⊸C](https://click-and-collect.linear-logic.org/?s=%21%28%21A%E2%8A%B8B%29%2C+%21%28%21B%E2%8A%B8C%29+%E2%8A%A2+%21A%E2%8A%B8C) (composition)
 
 ## Double Negation Translations
