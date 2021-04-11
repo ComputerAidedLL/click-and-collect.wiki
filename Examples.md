@@ -3,8 +3,8 @@
 ## Multiplicatives
 
 * [A⊗B ⊢ B⊗A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97B+%E2%8A%A2+B%E2%8A%97A) ≈ [A⅋B ⊢ B⅋A](https://click-and-collect.linear-logic.org/?s=A%E2%85%8BB+%E2%8A%A2+B%E2%85%8BA) (commutativity)
-* [(A⊗B)⊗C ⊢ A⊗(B⊗C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%8A%97B%29%E2%8A%97C+%E2%8A%A2+A%E2%8A%97%28B%E2%8A%97C%29) (associativity)
-* [A⊗(B⊗C) ⊢ (A⊗B)⊗C](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97%28B%E2%8A%97C%29+%E2%8A%A2+%28A%E2%8A%97B%29%E2%8A%97C) (associativity)
+* [(A⊗B)⊗C ⊢ A⊗(B⊗C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%8A%97B%29%E2%8A%97C+%E2%8A%A2+A%E2%8A%97%28B%E2%8A%97C%29) ≈ [A⅋(B⅋C) ⊢ (A⅋B)⅋C](https://click-and-collect.linear-logic.org/?s=A%E2%85%8B%28B%E2%85%8BC%29+%E2%8A%A2+%28A%E2%85%8BB%29%E2%85%8BC) (associativity)
+* [A⊗(B⊗C) ⊢ (A⊗B)⊗C](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97%28B%E2%8A%97C%29+%E2%8A%A2+%28A%E2%8A%97B%29%E2%8A%97C) ≈ [(A⅋B)⅋C ⊢ A⅋(B⅋C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%85%8BB%29%E2%85%8BC+%E2%8A%A2+A%E2%85%8B%28B%E2%85%8BC%29) (associativity)
 * [A ⊢ A⊗1](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%E2%8A%971) ≈ [A⅋⊥ ⊢ A](https://click-and-collect.linear-logic.org/?s=A%E2%85%8B%E2%8A%A5+%E2%8A%A2+A) (unit)
 * [A⊗1 ⊢ A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%971+%E2%8A%A2+A) ≈ [A ⊢ A⅋⊥](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%E2%85%8B%E2%8A%A5) (unit)
 * [(A⊸B)⊗C ⊢ A⊸(B⊗C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%8A%B8B%29%E2%8A%97C+%E2%8A%A2+A%E2%8A%B8%28B%E2%8A%97C%29) ≈ [(A⅋B)⊗C ⊢ A⅋(B⊗C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%85%8BB%29%E2%8A%97C+%E2%8A%A2+A%E2%85%8B%28B%E2%8A%97C%29) (linear distributivity)
@@ -50,6 +50,10 @@
 ## Church Natural Numbers
 
 * [!(A⊸A)⊸!(A⊸A)](https://click-and-collect.linear-logic.org/?s=%21%28A%E2%8A%B8A%29%E2%8A%B8%21%28A%E2%8A%B8A%29)
+
+## Binary Lists
+
+* [!(A⊸A)⊸!(A⊸A)⊸!(A⊸A)](https://click-and-collect.linear-logic.org/?s=%21%28A%E2%8A%B8A%29%E2%8A%B8%21%28A%E2%8A%B8A%29%E2%8A%B8%21%28A%E2%8A%B8A%29)
 
 # Translations
 
