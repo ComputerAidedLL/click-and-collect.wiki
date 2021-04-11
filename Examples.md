@@ -71,12 +71,13 @@
 ## Decorations
 
 * [A⊸!B⊸A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%B8%21B%E2%8A%B8A) (K combinator)
-* [(A⊸B⊸C)⊸(A⊸B)⊸(!A⊸C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%8A%B8B%E2%8A%B8C%29%E2%8A%B8%28A%E2%8A%B8B%29%E2%8A%B8%28%21A%E2%8A%B8C%29) (S combinator)
+* [(A⊸B⊸C)⊸(A⊸B)⊸!A⊸C](https://click-and-collect.linear-logic.org/?s=%28A%E2%8A%B8B%E2%8A%B8C%29%E2%8A%B8%28A%E2%8A%B8B%29%E2%8A%B8%21A%E2%8A%B8C) (S combinator)
 * [((A⊸?B)⊸A)⊸?A](https://click-and-collect.linear-logic.org/?s=%28%28A%E2%8A%B8%3FB%29%E2%8A%B8A%29%E2%8A%B8%3FA) (Peirce's law)
 
 ## Girard's Encodings
 
 * [!A⊸!B⊸A](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%B8%21B%E2%8A%B8A) (K combinator)
+* [!(!A⊸!B⊸C)⊸!(!A⊸B)⊸!A⊸C](https://click-and-collect.linear-logic.org/?s=%21%28%21A%E2%8A%B8%21B%E2%8A%B8C%29%E2%8A%B8%21%28%21A%E2%8A%B8B%29%E2%8A%B8%21A%E2%8A%B8C) (S combinator)
 * [!(!A⊸B), !(!B⊸C) ⊢ !A⊸C](https://click-and-collect.linear-logic.org/?s=%21%28%21A%E2%8A%B8B%29%2C+%21%28%21B%E2%8A%B8C%29+%E2%8A%A2+%21A%E2%8A%B8C) (composition)
 
 ## Double Negation Translations
