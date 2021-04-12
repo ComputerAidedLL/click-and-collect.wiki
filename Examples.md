@@ -27,6 +27,7 @@
 * [!A ⊢ A](https://click-and-collect.linear-logic.org/?s=%21A+%E2%8A%A2+A) (dereliction)
 * [!A ⊢ !!A](https://click-and-collect.linear-logic.org/?s=%21A+%E2%8A%A2+%21%21A) (digging)
 * [!A ⊢ !?!A](https://click-and-collect.linear-logic.org/?s=%21A+%E2%8A%A2+%21%3F%21A)
+* [!?!?A ⊢ !?A](https://click-and-collect.linear-logic.org/?s=%21%3F%21%3FA+%E2%8A%A2+%21%3FA)
 * [!?!A ⊢ !?A](https://click-and-collect.linear-logic.org/?s=%21%3F%21A+%E2%8A%A2+%21%3FA)
 * [!?!A ⊢ ?!A](https://click-and-collect.linear-logic.org/?s=%21%3F%21A+%E2%8A%A2+%3F%21A)
 
