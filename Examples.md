@@ -44,6 +44,11 @@
 * [!A⊗!B ⊢ !(A⊗B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%97%21B+%E2%8A%A2+%21%28A%E2%8A%97B%29) (monoidality)
 * [!1 ⊢ 1](https://click-and-collect.linear-logic.org/?s=%211+%E2%8A%A2+1) (unit monoidality)
 
+## Exponential-Additive Interactions
+
+* [!A⊕!B ⊢ !(A⊕B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%95%21B+%E2%8A%A2+%21%28A%E2%8A%95B%29)
+* [!(A&B) ⊢ !A&!B](https://click-and-collect.linear-logic.org/?s=%21%28A%26B%29+%E2%8A%A2+%21A%26%21B)
+
 ## Exponential-Multiplicative-Additive Interactions
 
 * [!(A&amp;B) ⊢ !A⊗!B](https://click-and-collect.linear-logic.org/?s=%21%28A%26B%29+%E2%8A%A2+%21A%E2%8A%97%21B) ≈ [?A⅋?B ⊢ ?(A⊕B)](https://click-and-collect.linear-logic.org/?s=%3FA%E2%85%8B%3FB+%E2%8A%A2+%3F%28A%E2%8A%95B%29) (exponential isomorphism)
