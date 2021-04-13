@@ -10,6 +10,7 @@
 * [(A⊸B)⊗C ⊢ A⊸(B⊗C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%8A%B8B%29%E2%8A%97C+%E2%8A%A2+A%E2%8A%B8%28B%E2%8A%97C%29) ≈ [(A⅋B)⊗C ⊢ A⅋(B⊗C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%85%8BB%29%E2%8A%97C+%E2%8A%A2+A%E2%85%8B%28B%E2%8A%97C%29) (linear distributivity)
 * [A⊸A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%B8A) ≈ [A<sup>⊥</sup>⅋A](https://click-and-collect.linear-logic.org/?s=A%5E%E2%85%8BA) (identity)
 * [A⊸B, B⊸C ⊢ A⊸C](https://click-and-collect.linear-logic.org/?s=A%E2%8A%B8B%2C+B%E2%8A%B8C+%E2%8A%A2+A%E2%8A%B8C) (composition)
+* [A⊗(A⊸B) ⊢ B](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97%28A%E2%8A%B8B%29+%E2%8A%A2+B) (evaluation)
 
 ## Additives
 
