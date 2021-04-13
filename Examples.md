@@ -42,14 +42,16 @@
 
 * [!A ⊢ !A⊗!A](https://click-and-collect.linear-logic.org/?s=%21A+%E2%8A%A2+%21A%E2%8A%97%21A) ≈ [?A⅋?A ⊢ ?A](https://click-and-collect.linear-logic.org/?s=%3FA%E2%85%8B%3FA+%E2%8A%A2+%3FA) (contraction)
 * [!A ⊢ 1](https://click-and-collect.linear-logic.org/?s=%21A+%E2%8A%A2+1) ≈ [⊥ ⊢ ?A](https://click-and-collect.linear-logic.org/?s=%E2%8A%A5+%E2%8A%A2+%3FA) (weakening)
+* [!(A⊸B) ⊢ !A⊸!B](https://click-and-collect.linear-logic.org/?s=%21%28A%E2%8A%B8B%29+%E2%8A%A2+%21A%E2%8A%B8%21B) (promotion)
 * [!A⊗!B ⊢ !(A⊗B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%97%21B+%E2%8A%A2+%21%28A%E2%8A%97B%29) ≈ [?(A⅋B) ⊢ ?A⅋?B](https://click-and-collect.linear-logic.org/?s=%3F%28A%E2%85%8BB%29+%E2%8A%A2+%3FA%E2%85%8B%3FB) (monoidality)
-* [!(A⊸B) ⊢ !A⊸!B](https://click-and-collect.linear-logic.org/?s=%21%28A%E2%8A%B8B%29+%E2%8A%A2+%21A%E2%8A%B8%21B) (monoidality)
 * [!1 ⊢ 1](https://click-and-collect.linear-logic.org/?s=%211+%E2%8A%A2+1) ≈ [?⊥ ⊢ ⊥](https://click-and-collect.linear-logic.org/?s=%3F%E2%8A%A5+%E2%8A%A2+%E2%8A%A5) (unit monoidality)
 
 ## Exponential-Additive Interactions
 
-* [!A⊕!B ⊢ !(A⊕B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%95%21B+%E2%8A%A2+%21%28A%E2%8A%95B%29) ≈ [?(A&amp;B) ⊢ ?A&amp;?B](https://click-and-collect.linear-logic.org/?s=%3F%28A%26B%29+%E2%8A%A2+%3FA%26%3FB)
-* [!(A&amp;B) ⊢ !A&amp;!B](https://click-and-collect.linear-logic.org/?s=%21%28A%26B%29+%E2%8A%A2+%21A%26%21B) ≈ [?A⊕?B ⊢ ?(A⊕B)](https://click-and-collect.linear-logic.org/?s=%3FA%E2%8A%95%3FB+%E2%8A%A2+%3F%28A%E2%8A%95B%29)
+* [!A⊕!B ⊢ !(A⊕B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%95%21B+%E2%8A%A2+%21%28A%E2%8A%95B%29) ≈ [?(A&amp;B) ⊢ ?A&amp;?B](https://click-and-collect.linear-logic.org/?s=%3F%28A%26B%29+%E2%8A%A2+%3FA%26%3FB) (monoidality)
+* [?A⊕?B ⊢ ?(A⊕B)](https://click-and-collect.linear-logic.org/?s=%3FA%E2%8A%95%3FB+%E2%8A%A2+%3F%28A%E2%8A%95B%29) ≈ [!(A&amp;B) ⊢ !A&amp;!B](https://click-and-collect.linear-logic.org/?s=%21%28A%26B%29+%E2%8A%A2+%21A%26%21B) (monoidality)
+* [?(!?A⊕!?B) ⊢ ?!(?A⊕?B)](https://click-and-collect.linear-logic.org/?s=%3F%28%21%3FA%E2%8A%95%21%3FB%29+%E2%8A%A2+%3F%21%28%3FA%E2%8A%95%3FB%29) ≈ [!?(!A&amp;!B) ⊢ !(?!A&amp;?!B)](https://click-and-collect.linear-logic.org/?s=%21%3F%28%21A%26%21B%29+%E2%8A%A2+%21%28%3F%21A%26%3F%21B%29)
+* [?!(?A⊕?B) ⊢ ?(!?A⊕!?B)](https://click-and-collect.linear-logic.org/?s=%3F%21%28%3FA%E2%8A%95%3FB%29+%E2%8A%A2+%3F%28%21%3FA%E2%8A%95%21%3FB%29) ≈ [!(?!A&amp;?!B) ⊢ !?(!A&amp;!B)](https://click-and-collect.linear-logic.org/?s=%21%28%3F%21A%26%3F%21B%29+%E2%8A%A2+%21%3F%28%21A%26%21B%29)
 
 ## Exponential-Multiplicative-Additive Interactions
 
