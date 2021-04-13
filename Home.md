@@ -5,7 +5,7 @@
 ## Ongoing work
 
 * [X] [Coq](https://github.com/coq/coq)/[Yalla](https://github.com/olaure01/yalla) export
-* [ ] LaTeX and image export
+* [X] LaTeX export (and induced image export through pdf)
 * [ ] user call to an [automated prover](https://github.com/wujuihsuan2016/LL_prover) (this includes some proof import)
 * [ ] add cut rule ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12))
 * [ ] explicit exchange rule (with colored backgrounds to follow instances of formulas) ([issue #11](https://github.com/etiennecallies/click-and-collect/issues/11))
