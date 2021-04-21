@@ -4,12 +4,10 @@
 
 ## Testing Phase (available soon)
 
-* [X] automatic detection of non-provable sequents (by call to sufficient conditions)
-* [ ] auto-reverse mode: automatically apply reversible rules
 
 ## Near Future
 
-* [ ] user call to an [automated prover](https://github.com/wujuihsuan2016/LL_prover)
+* [ ] request to an [automated prover](https://github.com/wujuihsuan2016/LL_prover)
 * [ ] add cut rule ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12))
 * [ ] LaTeX export with implicit exchange rule (matching what is on the screen)
 * [ ] explicit exchange rule (with colored backgrounds to follow instances of formulas) ([issue #11](https://github.com/etiennecallies/click-and-collect/issues/11))
