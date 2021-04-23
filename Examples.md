@@ -47,7 +47,7 @@
 * [!A ⊢ 1](https://click-and-collect.linear-logic.org/?s=%21A+%E2%8A%A2+1) ≈ [⊥ ⊢ ?A](https://click-and-collect.linear-logic.org/?s=%E2%8A%A5+%E2%8A%A2+%3FA) (weakening)
 * [!(A⊸B) ⊢ !A⊸!B](https://click-and-collect.linear-logic.org/?s=%21%28A%E2%8A%B8B%29+%E2%8A%A2+%21A%E2%8A%B8%21B) (promotion)
 * [!A⊗!B ⊢ !(A⊗B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%97%21B+%E2%8A%A2+%21%28A%E2%8A%97B%29) ≈ [?(A⅋B) ⊢ ?A⅋?B](https://click-and-collect.linear-logic.org/?s=%3F%28A%E2%85%8BB%29+%E2%8A%A2+%3FA%E2%85%8B%3FB) (monoidality)
-* [!1 ⊢ 1](https://click-and-collect.linear-logic.org/?s=%211+%E2%8A%A2+1) ≈ [?⊥ ⊢ ⊥](https://click-and-collect.linear-logic.org/?s=%3F%E2%8A%A5+%E2%8A%A2+%E2%8A%A5) (unit monoidality)
+* [1 ⊢ !1](https://click-and-collect.linear-logic.org/?s=1+%E2%8A%A2+%211) ≈ [?⊥ ⊢ ⊥](https://click-and-collect.linear-logic.org/?s=%3F%E2%8A%A5+%E2%8A%A2+%E2%8A%A5) (unit monoidality)
 
 ## Exponential-Additive Interactions
 
