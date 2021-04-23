@@ -22,6 +22,7 @@
 * [A ⊢ A&amp;A](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%26A) ≈ [A⊕A ⊢ A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%95A+%E2%8A%A2+A) (idempotency)
 * [A&amp;A ⊢ A](https://click-and-collect.linear-logic.org/?s=A%26A+%E2%8A%A2+A) ≈ [A ⊢ A⊕A](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%E2%8A%95A) (idempotency)
 * [A ⊢ ⊤](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+%E2%8A%A4) ≈ [0 ⊢ A](https://click-and-collect.linear-logic.org/?s=0+%E2%8A%A2+A) (terminal / initial)
+* [A⊕(B&amp;C) ⊢ (A⊕B)&amp;(A⊕C)](https://click-and-collect.linear-logic.org/?s=A%E2%8A%95%28B%26C%29+%E2%8A%A2+%28A%E2%8A%95B%29%26%28A%E2%8A%95C%29)  ≈ [(A&amp;B)⊕(A&amp;C) ⊢ A&amp;(B⊕C)](https://click-and-collect.linear-logic.org/?s=%28A%26B%29%E2%8A%95%28A%26C%29+%E2%8A%A2+A%26%28B%E2%8A%95C%29)
 
 ## Exponentials
 
@@ -38,6 +39,7 @@
 * [(A⊗B)⊕(A⊗C) ⊢ A⊗(B⊕C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%8A%97B%29%E2%8A%95%28A%E2%8A%97C%29+%E2%8A%A2+A%E2%8A%97%28B%E2%8A%95C%29) ≈ [A⅋(B&amp;C) ⊢ (A⅋B)&amp;(A⅋C)](https://click-and-collect.linear-logic.org/?s=A%E2%85%8B%28B%26C%29+%E2%8A%A2+%28A%E2%85%8BB%29%26%28A%E2%85%8BC%29) ≈ [A⊸(B&amp;C) ⊢ (A⊸B)&amp;(A⊸C)](https://click-and-collect.linear-logic.org/?s=A%E2%8A%B8%28B%26C%29+%E2%8A%A2+%28A%E2%8A%B8B%29%26%28A%E2%8A%B8C%29) ≈ [A⊕B⊸C ⊢ (A⊸C)&amp;(B⊸C)](https://click-and-collect.linear-logic.org/?s=A%E2%8A%95B%E2%8A%B8C+%E2%8A%A2+%28A%E2%8A%B8C%29%26%28B%E2%8A%B8C%29) (distributivity)
 * [A⊗0 ⊢ 0](https://click-and-collect.linear-logic.org/?s=A%E2%8A%970+%E2%8A%A2+0) ≈ [⊤ ⊢ A⅋⊤](https://click-and-collect.linear-logic.org/?s=%E2%8A%A4+%E2%8A%A2+A%E2%85%8B%E2%8A%A4) ≈ [⊤ ⊢ A⊸⊤](https://click-and-collect.linear-logic.org/?s=%E2%8A%A4+%E2%8A%A2+A%E2%8A%B8%E2%8A%A4) ≈ [⊤ ⊢ 0⊸A](https://click-and-collect.linear-logic.org/?s=%E2%8A%A4+%E2%8A%A2+0%E2%8A%B8A) (absorption)
 * [0 ⊢ A⊗0](https://click-and-collect.linear-logic.org/?s=0+%E2%8A%A2+A%E2%8A%970) ≈ [A⅋⊤ ⊢ ⊤](https://click-and-collect.linear-logic.org/?s=A%E2%85%8B%E2%8A%A4+%E2%8A%A2+%E2%8A%A4) ≈ [A⊸⊤ ⊢ ⊤](https://click-and-collect.linear-logic.org/?s=A%E2%8A%B8%E2%8A%A4+%E2%8A%A2+%E2%8A%A4) ≈ [0⊸A ⊢ ⊤](https://click-and-collect.linear-logic.org/?s=0%E2%8A%B8A+%E2%8A%A2+%E2%8A%A4) (absorption)
+* [A⊗(B&amp;C) ⊢ (A⊗B)&amp;(A⊗C)](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97%28B%26C%29+%E2%8A%A2+%28A%E2%8A%97B%29%26%28A%E2%8A%97C%29) ≈ [(A⅋B)⊕(A⅋C) ⊢ A⅋(B⊕C)](https://click-and-collect.linear-logic.org/?s=%28A%E2%85%8BB%29%E2%8A%95%28A%E2%85%8BC%29+%E2%8A%A2+A%E2%85%8B%28B%E2%8A%95C%29)
 
 ## Exponential-Multiplicative Interactions
 
