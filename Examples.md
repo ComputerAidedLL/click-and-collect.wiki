@@ -116,3 +116,6 @@
 * [⊢ ?(A⅋A), ?(B⅋B⅋B), ?(A<sup>⊥</sup>⅋B<sup>⊥</sup>), ?(⊥⊗⊥)](https://click-and-collect.linear-logic.org/?s=%E2%8A%A2+%3F%28A%E2%85%8BA%29%2C+%3F%28B%E2%85%8BB%E2%85%8BB%29%2C+%3F%28A%5E%E2%85%8BB%5E%29%2C+%3F%28%E2%8A%A5%E2%8A%97%E2%8A%A5%29) (lcm of 2 and 3)
 * [?(A<sup>⊥</sup>⊕A)](https://click-and-collect.linear-logic.org/?s=%3F%28A%5E%E2%8A%95A%29)
 * [⊢ (1⅋1)⊗⊥, ?(?1⊗?1)](https://click-and-collect.linear-logic.org/?s=%E2%8A%A2+%281%E2%85%8B1%29%E2%8A%97%E2%8A%A5%2C+%3F%28%3F1%E2%8A%97%3F1%29)
+* [A⊗!(A⊸A⊗A)⊗!(A⊸1) ⊢ 1](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97%21%28A%E2%8A%B8A%E2%8A%97A%29%E2%8A%97%21%28A%E2%8A%B81%29+%E2%8A%A2+1)
+* [A⊗!(A⊸A⊗A)⊗!(A⊸1) ⊢ (A⊗!(A⊸A⊗A)⊗!(A⊸1))⊗(A⊗!(A⊸A⊗A)⊗!(A⊸1))](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97%21%28A%E2%8A%B8A%E2%8A%97A%29%E2%8A%97%21%28A%E2%8A%B81%29+%E2%8A%A2+%28A%E2%8A%97%21%28A%E2%8A%B8A%E2%8A%97A%29%E2%8A%97%21%28A%E2%8A%B81%29%29%E2%8A%97%28A%E2%8A%97%21%28A%E2%8A%B8A%E2%8A%97A%29%E2%8A%97%21%28A%E2%8A%B81%29%29)
+
