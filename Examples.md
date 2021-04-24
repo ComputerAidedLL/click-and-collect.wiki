@@ -20,7 +20,7 @@
 * [A ⊢ A&amp;⊤](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%26%E2%8A%A4) ≈ [A⊕0 ⊢ A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%950+%E2%8A%A2+A) (unit)
 * [A&amp;⊤ ⊢ A](https://click-and-collect.linear-logic.org/?s=A%26%E2%8A%A4+%E2%8A%A2+A) ≈ [A ⊢ A⊕0](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%E2%8A%950) (unit)
 * [A ⊢ A&amp;A](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%26A) ≈ [A⊕A ⊢ A](https://click-and-collect.linear-logic.org/?s=A%E2%8A%95A+%E2%8A%A2+A) (idempotency)
-* [A&amp;A ⊢ A](https://click-and-collect.linear-logic.org/?s=A%26A+%E2%8A%A2+A) ≈ [A ⊢ A⊕A](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%E2%8A%95A) (idempotency)
+* [A&amp;B ⊢ A](https://click-and-collect.linear-logic.org/?s=A%26B+%E2%8A%A2+A) ≈ [A ⊢ A⊕B](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+A%E2%8A%95B) (projection / injection)
 * [A ⊢ ⊤](https://click-and-collect.linear-logic.org/?s=A+%E2%8A%A2+%E2%8A%A4) ≈ [0 ⊢ A](https://click-and-collect.linear-logic.org/?s=0+%E2%8A%A2+A) (terminal / initial)
 * [A⊕(B&amp;C) ⊢ (A⊕B)&amp;(A⊕C)](https://click-and-collect.linear-logic.org/?s=A%E2%8A%95%28B%26C%29+%E2%8A%A2+%28A%E2%8A%95B%29%26%28A%E2%8A%95C%29)  ≈ [(A&amp;B)⊕(A&amp;C) ⊢ A&amp;(B⊕C)](https://click-and-collect.linear-logic.org/?s=%28A%26B%29%E2%8A%95%28A%26C%29+%E2%8A%A2+A%26%28B%E2%8A%95C%29)
 
@@ -50,7 +50,7 @@
 * [1 ⊢ !1](https://click-and-collect.linear-logic.org/?s=1+%E2%8A%A2+%211) ≈ [?⊥ ⊢ ⊥](https://click-and-collect.linear-logic.org/?s=%3F%E2%8A%A5+%E2%8A%A2+%E2%8A%A5) (unit monoidality)
 * [?(!A⊗!B) ⊢ ?!(A⊗B)](https://click-and-collect.linear-logic.org/?s=%3F%28%21A%E2%8A%97%21B%29+%E2%8A%A2+%3F%21%28A%E2%8A%97B%29) ≈ [!?(A⅋B) ⊢ !(?A⅋?B)](https://click-and-collect.linear-logic.org/?s=%21%3F%28A%E2%85%8BB%29+%E2%8A%A2+%21%28%3FA%E2%85%8B%3FB%29)
 * [!?!A⊗!?!B ⊢ !?!(A⊗B)](https://click-and-collect.linear-logic.org/?s=%21%3F%21A%E2%8A%97%21%3F%21B+%E2%8A%A2+%21%3F%21%28A%E2%8A%97B%29) ≈ [?!?(A⅋B) ⊢ ?!?A⅋?!?B](https://click-and-collect.linear-logic.org/?s=%3F%21%3F%28A%E2%85%8BB%29+%E2%8A%A2+%3F%21%3FA%E2%85%8B%3F%21%3FB)
-
+* [1 ⊢ !?1](https://click-and-collect.linear-logic.org/?s=1+%E2%8A%A2+%21%3F1) ≈ [?!⊥ ⊢ ⊥](https://click-and-collect.linear-logic.org/?s=%3F%21%E2%8A%A5+%E2%8A%A2+%E2%8A%A5)
 
 ## Exponential-Additive Interactions
 
@@ -114,4 +114,5 @@
 * [A⊗(A⊸A) ⊢ A⊗!(A⊸A)](https://click-and-collect.linear-logic.org/?s=A%E2%8A%97%28A%E2%8A%B8A%29+%E2%8A%A2+A%E2%8A%97%21%28A%E2%8A%B8A%29) (variant on Beffara's formula)
 * [⊢ ?A, ?(B⅋B), ?(A<sup>⊥</sup>⅋B<sup>⊥</sup>), ?(⊥⊗⊥)](https://click-and-collect.linear-logic.org/?s=%E2%8A%A2+%3FA%2C+%3F%28B%E2%85%8BB%29%2C+%3F%28A%5E%E2%85%8BB%5E%29%2C+%3F%28%E2%8A%A5%E2%8A%97%E2%8A%A5%29) (lcm of 1 and 2)
 * [⊢ ?(A⅋A), ?(B⅋B⅋B), ?(A<sup>⊥</sup>⅋B<sup>⊥</sup>), ?(⊥⊗⊥)](https://click-and-collect.linear-logic.org/?s=%E2%8A%A2+%3F%28A%E2%85%8BA%29%2C+%3F%28B%E2%85%8BB%E2%85%8BB%29%2C+%3F%28A%5E%E2%85%8BB%5E%29%2C+%3F%28%E2%8A%A5%E2%8A%97%E2%8A%A5%29) (lcm of 2 and 3)
+* [?(A<sup>⊥</sup>⊕A)](https://click-and-collect.linear-logic.org/?s=%3F%28A%5E%E2%8A%95A%29)
 * [⊢ (1⅋1)⊗⊥, ?(?1⊗?1)](https://click-and-collect.linear-logic.org/?s=%E2%8A%A2+%281%E2%85%8B1%29%E2%8A%97%E2%8A%A5%2C+%3F%28%3F1%E2%8A%97%3F1%29)
