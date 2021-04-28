@@ -12,6 +12,11 @@
 # Formula Definitions
 
 * **Goal:** provide short names for compound formulas, and rely on the same mechanism to manipulate infinite formulas described through recursive equations
+    ```
+    𝔹 ::= (A ⊗ A) ⊸ (A ⊗ A)
+    ℕ ::= !(A ⊸ A) ⊸ !(A ⊸ A)
+    o ::= !o ⊸ o
+    ```
 * **Interface:**
   * provide a list of fields to input expressions of the shape `name ::= formula`
   * `name` can be "defined" only once
