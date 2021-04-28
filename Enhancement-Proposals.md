@@ -9,6 +9,22 @@
   * for `Coq` export, only σ<sub>2</sub> matters, the conclusion of the proof is ⊢ Γσ<sub>2</sub>, as well as for exports with explicit exchange rules
   * for export with implicit exchange rule, the displayed conclusion of the proof is ⊢ Γσ<sub>1</sub>
 
+# Formula Definitions
+
+* **Goal:** provide short names for compound formulas, and rely on the same mechanism to manipulate infinite formulas described through recursive equations
+* **Interface:**
+  * provide a list of fields to input expressions of the shape `name ::= formula`
+  * `name` can be "defined" only once
+  * clicking on an atom `name` (or dual `name`<sup>⊥</sup>) which is a defined name unfolds the definition once (or its dual)
+* **Code:**
+  * register an association table `(name, formula)` according to input definitions by the user
+  * add _unfold rule_ with premise ⊢ Γ, A, Δ and conclusion ⊢ Γ, X, Δ, and with premise ⊢ Γ, A<sup>⊥</sup>, Δ and conclusion ⊢ Γ, X<sup>⊥</sup>, Δ if `(X, A)` is a registered definition
+  * _unfold_ has priority over _axiom_: clicking on X in ⊢ X, X<sup>⊥</sup> unfolds X if X is defined rather than applying an axiom rule (axiom rule is reachable through clicking on the turnstile)
+* **Possible Extensions**:
+  * automatic folding a formula A into X if a definition `X ::= A` is detected
+    * what if two definitions `X ::= A` and `Y ::= A`?
+    * if we have both `ℕ ::= !(A ⊸ A) ⊸ !(A ⊸ A)` and `𝕃 ::= !(A ⊸ A) ⊸ !(A ⊸ A) ⊸ !(A ⊸ A)`, do we want unfolding of `𝕃` to give `!(A ⊸ A) ⊸ ℕ`?
+
 # Cyclic Proofs
 
 * **Goal:** dealing with infinite proofs through back edges connecting a proof leaf to an identical sequent met previously during proof construction
