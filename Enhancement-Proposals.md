@@ -30,6 +30,23 @@
     * what if two definitions `X ::= A` and `Y ::= A`?
     * if we have both `ℕ ::= !(A ⊸ A) ⊸ !(A ⊸ A)` and `𝕃 ::= !(A ⊸ A) ⊸ !(A ⊸ A) ⊸ !(A ⊸ A)`, do we want unfolding of `𝕃` to give `!(A ⊸ A) ⊸ ℕ`?
 
+# Cut Rule
+* **Discussion:** [issue #12](https://github.com/etiennecallies/click-and-collect/issues/12)
+* **Goal:** integrate cut rule in proof construction
+* **Interface:**
+  * activate cut rule through option
+  * in cut mode, sequents are displayed as `⊢ . E , F , G , H .` where both `,` and `.` are clickable
+  * click on active `,` or `.` opens a pop-up asking for a cut formula `A`
+  * the cut rule is applied in the following shape with context split at clicking point
+    ```
+    ⊢ . Γ , A .      ⊢ . A^ , Δ .
+    _____________________________
+            ⊢ . Γ , Δ .
+    ```
+* **Code:**
+  * add a constructor to `proof`: `Cut_proof of formula list * formula * formula list * proof * proof`
+  * [`Coq` export](https://github.com/etiennecallies/click-and-collect/issues/12#issuecomment-817115777)
+
 # Cyclic Proofs
 
 * **Goal:** dealing with infinite proofs through back edges connecting a proof leaf to an identical sequent met previously during proof construction
