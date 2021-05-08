@@ -19,6 +19,7 @@
 
 * [ ] two-sided sequent calculus
 * [ ] intuitionistic linear logic
+* [ ] other linear logic variants (ELL, SLL, LLL, etc.)
 * [ ] quantifiers ([issue #16](https://github.com/etiennecallies/click-and-collect/issues/16))
 * [ ] contexts as first-class objects ([issue #13](https://github.com/etiennecallies/click-and-collect/issues/13))
 * [ ] cyclic linear logic (exchange restricted to circular shifts, requires to modify the definition of dual of a formula)
