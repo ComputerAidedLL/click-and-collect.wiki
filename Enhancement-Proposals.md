@@ -8,7 +8,7 @@
   * when the user modifies the order in an existing sequent, σ<sub>2</sub> is unchanged and σ<sub>1</sub> is updated
   * if a proof ends with an exchange rule, σ<sub>1</sub> = σ<sub>2</sub>
   * for `Coq` export, only σ<sub>2</sub> matters, the conclusion of the proof is ⊢ Γσ<sub>2</sub>, as well as for exports with explicit exchange rules
-  * for export with implicit exchange rule, the displayed conclusion of the proof is ⊢ Γσ<sub>1</sub>
+  * for export with implicit exchange rule, the displayed conclusion of the (sub)proof is ⊢ Γσ<sub>1</sub>
 
 # Formula Definitions
 
