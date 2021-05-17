@@ -6,14 +6,13 @@
 
 ## Testing Phase (available soon)
 
-* [X] LaTeX export with [implicit exchange rule](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#implicit-exchange) (matching what is on the screen)
+* [ ] save/restore current proof
 
 ## Near Future
 
 * [ ] [add cut rule](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#cut-rule)
 * [ ] [formula naming](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#formula-definitions) through (possibly recursive) equations (with click on name to unfold a definition inside a proof)
 * [ ] explicit exchange rule (with colored backgrounds to follow instances of formulas) ([issue #11](https://github.com/etiennecallies/click-and-collect/issues/11))
-* [ ] save/restore current proof
 
 ## Other directions
 
