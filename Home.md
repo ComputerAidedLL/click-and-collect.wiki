@@ -7,10 +7,10 @@
 ## Testing Phase (available soon)
 
 * [ ] save/restore current proof
+* [ ] [add cut rule](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#cut-rule)
 
 ## Near Future
 
-* [ ] [add cut rule](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#cut-rule)
 * [ ] [formula naming](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#formula-definitions) through (possibly recursive) equations (with click on name to unfold a definition inside a proof)
 * [ ] explicit exchange rule (with colored backgrounds to follow instances of formulas) ([issue #11](https://github.com/etiennecallies/click-and-collect/issues/11))
 
