@@ -6,8 +6,7 @@
 
 ## Testing Phase (available soon)
 
-* [ ] save/restore current proof
-* [ ] [add cut rule](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#cut-rule)
+_nothing ready, ongoing work on formula naming and Coq export with cuts_
 
 ## Near Future
 
