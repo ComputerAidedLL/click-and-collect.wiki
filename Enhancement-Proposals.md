@@ -17,6 +17,10 @@
   * register an association table `(name, formula)` according to input definitions by the user
   * add _unfold rule_ with premise ⊢ Γ, A, Δ and conclusion ⊢ Γ, X, Δ, and with premise ⊢ Γ, A<sup>⊥</sup>, Δ and conclusion ⊢ Γ, X<sup>⊥</sup>, Δ if `(X, A)` is a registered definition
   * _unfold_ has priority over _axiom_: clicking on X in ⊢ X, X<sup>⊥</sup> unfolds X if X is defined rather than applying an axiom rule (axiom rule is reachable through clicking on the turnstile)
+  * define an unfolding function on sequents to call provability checks and automated prover
+    * no unfolding of definitions
+    * eliminate cycles in definitions (by erasure) and unfold the obtained restricted definition set
+  * generalize context of promotion rules to formulas defined as a `?` formula (this may require to do a finite unfolding of a possibly cyclic set of definitions)
   * `Coq` export
     * non-recursive definitions using `Notation`: allows implicit use of definitions, entails some automatic folding
     * non-recursive definitions using `Definition`: explicit `unfold` matches use of _unfold_ rule
