@@ -61,12 +61,14 @@
   * implement each proof-transformation action defined in the interface
   * check 'availability' of each proof transformation to decide if buttons should be active or not
 * **Transformations**
-  * ***axiom expansion***
-    * 3 buttons (active or not, depending on the shape of the formula)
-      * one-step expansion (for pairs of non atomic formulas): applies reversible rule, then non-reversible one
-      * full expansion: iteratively applies one-step expansion
-      * focused expansion
-  * ***cut elimination***
+  * ***axiom expansion***: 3 buttons on `ax` rules (active or not, depending on the shape of the formulas)
+    * one-step expansion (for pairs of non atomic formulas): applies reversible rule, then non-reversible one
+    * full alternating expansion: iteratively applies one-step expansion
+    * focused expansion
+  * ***cut elimination***: 3 buttons on `cut` rules (active or not, depending on premises)
+    * `←`: commutative left (including `ax/*`, `⊤/*`, as well as `?c/*`, `?w/*` and `?p/*` if `*` has `?`-context)
+    * `↑`: key case (only `!/?d` for exponentials, none for `⊤`)
+    * `→`: commutative right (cf commutative left)
   * ***reversing***
     * click on a reversible connective (including `!` in `?`-context): applies the corresponding rule and do the corresponding reversing in the above proof (may require some axiom expansion steps)
   * ***focusing***
