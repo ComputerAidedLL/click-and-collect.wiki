@@ -74,6 +74,6 @@
     * click on a reversible connective (including `!` in `?`-context): applies the corresponding rule and do the corresponding reversing in the above proof (may require some axiom expansion steps, and modifying hypotheses as well)
   * ***focusing***
     * _local focusing_: click on a positive connective attracts as many positive rules as possible to it
-    * _global focusing_: for complete proofs, generates a focused proof by rule commutations
+    * _global focusing_: for complete proofs, generates a cut-free focused proof by rule commutations (this is atomic weapon applying almost all the other transformations)
   * ***substitution***
     * click on an atomic formula: opens a pop-up asking for a formula and applies substitution everywhere in the proof
