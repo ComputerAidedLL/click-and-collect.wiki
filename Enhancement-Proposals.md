@@ -53,10 +53,11 @@
 * **Discussion:** [issue #119](https://github.com/etiennecallies/click-and-collect/issues/119)
 * **Goal:** define a special mode for proof transformations
 * **Interface:**
-  * activate proof-transformation mode
+  * activate proof-transformation mode (which deactivates other options, keeps export, possible to come back to proof-editing mode)
     * completely changes the impact of clicking on proofs: current proof is frozen
     * no drag-and-drop at all
-    * introduces buttons (on the left?) of rules to be transformed
+    * introduces buttons (on the left?) of rules for transformations
+    * changes `Help`
 * **Code:**
   * implement each proof-transformation action defined in the interface
   * check 'availability' of each proof transformation to decide if buttons should be active or not
