@@ -30,26 +30,6 @@
     * what if two definitions `X ::= A` and `Y ::= A`?
     * if we have both `ℕ ::= !(A ⊸ A) ⊸ !(A ⊸ A)` and `𝕃 ::= !(A ⊸ A) ⊸ !(A ⊸ A) ⊸ !(A ⊸ A)`, do we want unfolding of `𝕃` to give `!(A ⊸ A) ⊸ ℕ`?
 
-# Cut Rule
-* **Discussion:** [issue #12](https://github.com/etiennecallies/click-and-collect/issues/12)
-* **Goal:** integrate cut rule in proof construction
-* **Interface:**
-  * activate cut rule through option
-  * in cut mode, sequents are displayed as `⊢ . E , F , G , H .` where both `,` and `.` are clickable
-  * click on active `,` or `.` opens a pop-up asking for a cut formula `A`
-  * the cut rule is applied in the following shape with context split at clicking point
-    ```
-    ⊢ . Γ , A .      ⊢ . A^ , Δ .
-    ─────────────────────────────
-            ⊢ . Γ , Δ .
-    ```
-* **Code:**
-  * add a constructor to `proof`: `Cut_proof of formula list * formula * formula list * proof * proof`
-  * [`Coq` export](https://github.com/etiennecallies/click-and-collect/issues/12#issuecomment-817115777)
-    * define two installation modes for `NanoYalla`
-    * one binding to [`Yalla`](https://perso.ens-lyon.fr/olivier.laurent/yalla/) and providing a certified proof of cut admissibility
-    * one which is autonomous but introduces cut admissibility as an axiom
-
 # Explicit Exchange
 
 * **Discussion:** [issue #11](https://github.com/etiennecallies/click-and-collect/issues/11)
@@ -68,3 +48,25 @@
 
 * **Goal:** dealing with infinite proofs through back edges connecting a proof leaf to an identical sequent met previously during proof construction
 * **Interface:** drag and drop a turnstile symbol to another sequent which is equal (not up to permutation since permutation is meaningful) and lower in the proof (this has to be checked)
+
+# Proof Transformations
+* **Discussion:** [issue #119](https://github.com/etiennecallies/click-and-collect/issues/119)
+* **Goal:** define a special mode for proof transformations
+* **Interface:**
+  * activate proof-transformation mode
+    * completely changes the impact of clicking on proofs: current proof is frozen
+    * no drag-and-drop at all
+    * introduces buttons (on the left?) of rules to be transformed
+* **Code:**
+  * implement each proof-transformation action defined in the interface
+  * check 'availability' of each proof transformation to decide if buttons should be active or not
+* **Transformations**
+  * ***axiom expansion***
+    * 3 buttons (active or not, depending on the shape of the formula)
+      * one-step expansion (for pairs of non atomic formulas): applies reversible rule, then non-reversible one
+      * full expansion: iteratively applies one-step expansion
+      * focused expansion
+  * ***cut elimination***
+  * ***reversing***
+    * click on a reversible connective (including `!` in `?`-context): applies the corresponding rule and do the corresponding reversing in the above proof (may require some axiom expansion steps)
+  * ***focusing***
