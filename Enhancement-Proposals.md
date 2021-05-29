@@ -67,8 +67,20 @@
     * full alternating expansion: iteratively applies one-step expansion (possibly a double click on one-step expansion button rather than a dedicated one)
     * focused expansion
   * ***cut elimination***: 3 buttons on `cut` rules (active or not, depending on premises)
-    * `←`: commutative left (including `ax/*`, `⊤/*`, as well as `?c/*`, `?w/*` and `?p/*` if `*` has `?`-context)
-    * `↑`: key case (only `!/?d` for exponentials, none for `⊤`)
+    * due to the implicit exchange rules, the pattern to take into consideration is:
+       ```
+             rule             rule
+           exchange         exchange
+                      cut
+       ```
+    * `←`: commutative left
+       ```
+       ax (left formula) / *, ax (right formula) / *, ⊤ (context) / *, ⊥ (context) / *, ⊗ (left context) / *, ⊗ (right context) / *, ⅋ (context) / *, & (context) / *, ⊕1 (context) / *, ⊕2 (context) / *, ! (context) / * (with ?-context), ?d (context) / *, ?w (context) / *, ?w (main) / * (with ?-context), ?c (context) / *, ?c (main) / * (with ?-context), cut (left context) / *, cut (right context) / *
+       ```
+    * `↑`: key case
+       ```
+       1 / ⊥, ⊗ / ⅋, & / ⊕1, & / ⊕2, ! / ?d
+       ```
     * `→`: commutative right (cf commutative left)
   * ***reversing***
     * click on a reversible connective (including `!` in `?`-context): applies the corresponding rule and do the corresponding reversing in the above proof (may require some axiom expansion steps, and modifying hypotheses as well)
