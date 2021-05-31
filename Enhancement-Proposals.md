@@ -82,6 +82,8 @@
        1 / ⊥, ⊗ / ⅋, & / ⊕1, & / ⊕2, ! / ?d
        ```
     * `→`: commutative right (cf commutative left)
+    * double-click on `↑`: eliminates the considered cut as well as all its residuals
+    * _full cut elimination_: remove all cuts from the proof
   * ***reversing***
     * click on a reversible connective (including `!` in `?`-context): applies the corresponding rule and do the corresponding reversing in the above proof (may require some axiom expansion steps, and modifying hypotheses as well)
   * ***focusing***
