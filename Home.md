@@ -10,7 +10,7 @@
 
 ## Near Future
 
-_to be decided_
+* [ ] [special mode for proof transformations](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#proof-transformations) (cut elimination, axiom expansion, reversing, focusing, substitution, etc.) ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12), [issue #119](https://github.com/etiennecallies/click-and-collect/issues/119))
 
 ## Other directions
 
@@ -20,7 +20,6 @@ _to be decided_
 * [ ] quantifiers ([issue #16](https://github.com/etiennecallies/click-and-collect/issues/16))
 * [ ] contexts as first-class objects ([issue #13](https://github.com/etiennecallies/click-and-collect/issues/13))
 * [ ] cyclic linear logic (exchange restricted to circular shifts, requires to modify the definition of dual of a formula)
-* [ ] [special mode for proof transformations](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#proof-transformations) (cut elimination, axiom expansion, reversing, focusing, substitution, etc.) ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12), [issue #119](https://github.com/etiennecallies/click-and-collect/issues/119))
 * [ ] explicit exchange rule (with colored backgrounds to follow instances of formulas) ([issue #11](https://github.com/etiennecallies/click-and-collect/issues/11))
 * [ ] [back edges for regular proofs](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#cyclic-proofs)
 * [ ] fixed-point connectives in formulas
