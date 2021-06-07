@@ -6,7 +6,7 @@
 
 ## Testing Phase (available soon)
 
-* [ ] [formula naming](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#formula-definitions) through (possibly recursive) equations (with click on name to unfold a definition inside a proof)
+_ongoing refactoring of API_
 
 ## Near Future
 
