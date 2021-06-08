@@ -1,35 +1,3 @@
-# Formula Definitions
-
-* **Goal:** provide short names for compound formulas, and rely on the same mechanism to manipulate infinite formulas described through recursive equations
-    ```
-    𝔹 ::= (A ⊗ A) ⊸ (A ⊗ A)
-    ℕ ::= !(A ⊸ A) ⊸ !(A ⊸ A)
-    o ::= !o ⊸ o
-    ```
-* **Interface:**
-  * provide a list of fields to input expressions of the shape `name ::= formula`
-  * `name` can be "defined" only once
-  * clicking on an atom `name` (or dual `name`<sup>⊥</sup>) which is a defined name unfolds the definition once (or its dual)
-  * possibilities for _unfold_ rule display:
-    * _implicit_: in place unfold as for implicit exchange
-    * _explicit_: this _unfold_ rule might be displayed differently from others with dashed line for example
-* **Code:**
-  * register an association table `(name, formula)` according to input definitions by the user
-  * add _unfold rule_ with premise ⊢ Γ, A, Δ and conclusion ⊢ Γ, X, Δ, and with premise ⊢ Γ, A<sup>⊥</sup>, Δ and conclusion ⊢ Γ, X<sup>⊥</sup>, Δ if `(X, A)` is a registered definition
-  * _unfold_ has priority over _axiom_: clicking on X in ⊢ X, X<sup>⊥</sup> unfolds X if X is defined rather than applying an axiom rule (axiom rule is reachable through clicking on the turnstile)
-  * define an unfolding function on sequents to call provability checks and automated prover
-    * no unfolding of definitions
-    * eliminate cycles in definitions (by erasure) and unfold the obtained restricted definition set
-  * generalize context of promotion rules to formulas defined as a `?` formula (this may require to do a finite unfolding of a possibly cyclic set of definitions)
-  * `Coq` export
-    * non-recursive definitions using `Notation`: allows implicit use of definitions, entails some automatic folding
-    * non-recursive definitions using `Definition`: explicit `unfold` matches use of _unfold_ rule
-    * recursive definitions: _to be investigated_, maybe using a co-inductive definition of formulas
-* **Possible Extensions**:
-  * automatic folding a formula A into X if a definition `X ::= A` is detected
-    * what if two definitions `X ::= A` and `Y ::= A`?
-    * if we have both `ℕ ::= !(A ⊸ A) ⊸ !(A ⊸ A)` and `𝕃 ::= !(A ⊸ A) ⊸ !(A ⊸ A) ⊸ !(A ⊸ A)`, do we want unfolding of `𝕃` to give `!(A ⊸ A) ⊸ ℕ`?
-
 # Explicit Exchange
 
 * **Discussion:** [issue #11](https://github.com/etiennecallies/click-and-collect/issues/11)
