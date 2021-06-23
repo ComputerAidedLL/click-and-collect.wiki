@@ -9,7 +9,7 @@
   * a drag and drop operation on a sequent which is premise of an explicit exchange rule does not generate a new rule and updates the permutation
 * **Options / Choices:**
   * mention the permutation in the rule name
-  * use explicit exchange rules of the shape `⊢ Γ, A, Δ, Σ` <-> `⊢ Γ, Δ, A, Σ` (thus matching each drag and drop operation)
+  * use explicit exchange rules of the shape `⊢ Γ, A, Δ, Σ` ⟷ `⊢ Γ, Δ, A, Σ` (thus matching each drag and drop operation)
   * add colors to follow occurrences
 
 # Cyclic Proofs
@@ -43,11 +43,11 @@
        ```
     * `←`: commutative left
        ```
-       ax (left formula) / *, ax (right formula) / *, ⊤ (context) / *, ⊥ (context) / *, ⊗ (left context) / *, ⊗ (right context) / *, ⅋ (context) / *, & (context) / *, ⊕1 (context) / *, ⊕2 (context) / *, ! (context) / * (with ?-context), ?d (context) / *, ?w (context) / *, ?w (main) / * (with ?-context), ?c (context) / *, ?c (main) / * (with ?-context), cut (left context) / *, cut (right context) / *
+       ax (left formula) / *, ax (right formula) / *, ⊤ (context) / *, ⊥ (context) / *, ⊗ (left context) / *, ⊗ (right context) / *, ⅋ (context) / *, & (context) / *, ⊕1 (context) / *, ⊕2 (context) / *, ! (context) / * (with ?-context), ?d (context) / *, ?w (context) / *, ?w (main) / * (with ?-context), ?c (context) / *, ?c (main) / * (with ?-context), cut (left context) / *, cut (right context) / *, def (context) / *
        ```
     * `↑`: key case
        ```
-       1 / ⊥, ⊗ / ⅋, & / ⊕1, & / ⊕2, ! / ?d
+       1 / ⊥, ⊗ / ⅋, & / ⊕1, & / ⊕2, ! / ?d, def / def
        ```
     * `→`: commutative right (cf commutative left)
     * double-click on `↑`: eliminates the considered cut as well as all its residuals
