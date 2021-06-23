@@ -6,11 +6,11 @@
 
 ## Testing Phase (available soon)
 
-_ongoing refactoring of API_
+* [ ] [special mode for proof transformations](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#proof-transformations) (cut elimination, axiom expansion, reversing, focusing, substitution, etc.) ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12), [issue #119](https://github.com/etiennecallies/click-and-collect/issues/119))
 
 ## Near Future
 
-* [ ] [special mode for proof transformations](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#proof-transformations) (cut elimination, axiom expansion, reversing, focusing, substitution, etc.) ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12), [issue #119](https://github.com/etiennecallies/click-and-collect/issues/119))
+_to be decided_
 
 ## Other directions
 
