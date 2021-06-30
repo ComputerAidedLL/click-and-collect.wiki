@@ -124,3 +124,4 @@
 # Recursive Types
 
 * [o with o ::= !o⊸o](https://click-and-collect.linear-logic.org/?s=o&n=o%2C%21o%E2%8A%B8o)
+* [Ω](https://click-and-collect.linear-logic.org/?s=o&n=o%2C%21o%E2%8A%B8o&proof_transformation=1&p=XQAAgAD%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwA9iIoHZADSvL4AO2WnajJ4cSZ3uOM1Jm1oajsTKyplYJRzl9eyXig67oHQyYTslSub4UdC6wcpw%2BxPIisUM%2FDU96uPUsSW4WGq29bgQWSkZuLsHQNlQSuJJY1%2Fwhv%2Bwj5PBMOfWTPqJjekJ%2F4AbjjPeEld4aqcgmDL6nhNhNMqIK3S%2BdlPrnNUKMTK1Vsa7N6%2BexEUxZNp%2FAVwmpL4geAqFsConAqyJfOE5zu2%2B7nywsFHyyrXVuNV0HZj%2BED0T7kEC6L0Owu72AvFoeqhBXyT1HUNQWuiC7%2FLOjs69F7KAEeB7yyCyqCB3KkOkoHg%2F77Q0PQtVk1%2Fp6GM4Vsp5WILhMteYda%2FeO3Fu1jXAEm8yn4nln1Vtre47leZYwWdvMxffOXicd%2FV3Z6Ir2mMUEliMouw89fZhQVI73bekOs2J2Fadx2bL5bO8cFzjBDfatvESOsPHXFRyCjlFJ6%2BVyrKdvWYalFpbDT8BPQDcwwpDGQd1CqReqgD06Jg%2FQxs8za3RrKLh9M7B4MIPpILwPdqlvNqkijRVvWFLnzx%2F%2BdjltaFb7qUOfuQMbv%2F1XBR9g%3D%3D)
