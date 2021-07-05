@@ -6,7 +6,7 @@
 
 ## Testing Phase (available soon)
 
-* [ ] [special mode for proof transformations](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#proof-transformations) (cut elimination, axiom expansion, reversing, focusing, substitution, etc.) ([issue #12](https://github.com/etiennecallies/click-and-collect/issues/12), [issue #119](https://github.com/etiennecallies/click-and-collect/issues/119))
+* [ ] extending [special mode for proof transformations](https://github.com/etiennecallies/click-and-collect/wiki/Enhancement-Proposals#proof-transformations): reversing, focusing, etc.
 
 ## Near Future
 
