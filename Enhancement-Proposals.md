@@ -30,11 +30,11 @@
   * implement each proof-transformation action defined in the interface
   * check 'availability' of each proof transformation to decide if buttons should be active or not
 * **Transformations**
-  * ***axiom expansion***: 3 buttons on `ax` rules (active or not, depending on the shape of the formulas)
-    * one-step expansion (for pairs of non atomic formulas): applies reversible rule, then non-reversible one
-    * full alternating expansion: iteratively applies one-step expansion (possibly a double click on one-step expansion button rather than a dedicated one)
-    * focused expansion
-  * ***cut elimination***: 3 buttons on `cut` rules (active or not, depending on premises)
+  * [ ] ***axiom expansion***: 3 buttons on `ax` rules (active or not, depending on the shape of the formulas)
+    * [X] one-step expansion (for pairs of non atomic formulas): applies reversible rule, then non-reversible one
+    * [X] full alternating expansion: iteratively applies one-step expansion (possibly a double click on one-step expansion button rather than a dedicated one)
+    * [ ] focused expansion
+  * [X] ***cut elimination***: 3 buttons on `cut` rules (active or not, depending on premises)
     * due to the implicit exchange rules, the pattern to take into consideration is:
        ```
              rule             rule
@@ -52,10 +52,11 @@
     * `→`: commutative right (cf commutative left)
     * double-click on `↑`: eliminates the considered cut as well as all its residuals
     * _full cut elimination_: remove all cuts from the proof
-  * ***reversing***
-    * click on a reversible connective (including `!` in `?`-context): applies the corresponding rule and do the corresponding reversing in the above proof (may require some axiom expansion steps, and modifying hypotheses as well)
-  * ***focusing***
-    * _local focusing_: click on a positive connective attracts as many positive rules as possible to it
-    * _global focusing_: for complete proofs, generates a cut-free focused proof by rule commutations (this is atomic weapon applying almost all the other transformations)
-  * ***substitution***
+  * [ ] ***reversing***
+    * [ ] click on a reversible connective (including `!` in `?`-context): applies the corresponding rule and do the corresponding reversing in the above proof (may require some axiom expansion steps, and modifying hypotheses as well)
+    * [ ] double click on a reversible connective: applies recursively reversing on sub-formulas
+  * [ ] ***focusing***
+    * [ ] _local focusing_: click on a positive connective attracts as many positive rules as possible to it
+    * [ ] _global focusing_: for complete proofs, generates a cut-free focused proof by rule commutations (this is atomic weapon applying almost all the other transformations)
+  * [X] ***substitution***
     * click on an atomic formula: opens a pop-up asking for a formula and applies substitution everywhere in the proof
