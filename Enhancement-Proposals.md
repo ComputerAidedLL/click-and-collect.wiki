@@ -8,9 +8,9 @@
   * a drag and drop operation on a sequent which is not premise of an explicit exchange rule generates an exchange rule
   * a drag and drop operation on a sequent which is premise of an explicit exchange rule does not generate a new rule and updates the permutation
 * **Options / Choices:**
-  * mention the permutation in the rule name
-  * use explicit exchange rules of the shape `⊢ Γ, A, Δ, Σ` ⟷ `⊢ Γ, Δ, A, Σ` (thus matching each drag and drop operation)
-  * add colors to follow occurrences
+  * [ ] mention the permutation in the rule name
+  * [ ] use explicit exchange rules of the shape `⊢ Γ, A, Δ, Σ` ⟷ `⊢ Γ, Δ, A, Σ` (thus matching each drag and drop operation)
+  * [ ] add colors to follow occurrences
 
 # Cyclic Proofs
 
