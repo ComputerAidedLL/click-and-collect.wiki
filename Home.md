@@ -10,7 +10,8 @@
 
 ## Near Future
 
-_to be decided_
+* [ ] add colors to follow occurrences
+
 
 ## Other directions
 
