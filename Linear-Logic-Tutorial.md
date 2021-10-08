@@ -47,6 +47,12 @@ _Not all sequents below are provable!_
 32. [1 ⊢ !?1](https://click-and-collect.linear-logic.org/?s=1+%7C-+%21%3F1)
 33. [?A ⊢ !A](https://click-and-collect.linear-logic.org/?s=%3FA+%7C-+%21A)
 34. [?!A ⊢ ?!?!A](https://click-and-collect.linear-logic.org/?s=%3F%21A+%7C-+%3F%21%3F%21A)
-
-
+35. [⊢ 1⅋!?⊥, ?1⊗?1](https://click-and-collect.linear-logic.org/?s=%7C-+1%7C%21%3F_%2C+%3F1*%3F1)
+36. [⊢ (1⅋1)⊗⊥, ?(?1⊗?1)](https://click-and-collect.linear-logic.org/?s=%7C-+%281%7C1%29*_%2C+%3F%28%3F1*%3F1%29)
+37. [!A⊗!B ⊢ !(A⊗B)](https://click-and-collect.linear-logic.org/?s=%21A*%21B+%7C-+%21%28A*B%29)
+38. [?(!A⊕!B) ⊢ ?!(A⊕B)](https://click-and-collect.linear-logic.org/?s=%3F%28%21A%2B%21B%29+%7C-+%3F%21%28A%2BB%29)
+39. [!?!A⊗!?!B ⊢ !?!(A⊗B)](https://click-and-collect.linear-logic.org/?s=%21%3F%21A*%21%3F%21B+%7C-+%21%3F%21%28A*B%29)
+40. [⊢ (?0⅋1)⊗(⊥⅋!⊤)](https://click-and-collect.linear-logic.org/?s=%28%3F0%7C1%29*%28_%7C%21T%29)
+41. [!A⊗!B ⊢ !(A&B)](https://click-and-collect.linear-logic.org/?s=%21A*%21B+%7C-+%21%28A%26B%29)
+42. [?A⅋?B ⊢ ?(A⊕B)](https://click-and-collect.linear-logic.org/?s=%3FA%7C%3FB+%7C-+%3F%28A%2BB%29)
 
