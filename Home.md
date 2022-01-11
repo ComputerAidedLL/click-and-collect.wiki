@@ -1,6 +1,10 @@
-# [[Linear Logic Tutorial]]
+# Practice
 
-# [[Examples]]
+## [[Linear Logic Tutorial]]
+
+## [[Examples]]
+
+## [[Cut Elimination]]
 
 # [[Enhancement Proposals]]
 
