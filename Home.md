@@ -1,5 +1,7 @@
 # Practice
 
+## [C1ick ⅋ c⊗LLec⊥ tutorial](https://click-and-collect.linear-logic.org/#tutorial)
+
 ## [[Linear Logic Tutorial]]
 
 ## [[Examples]]
