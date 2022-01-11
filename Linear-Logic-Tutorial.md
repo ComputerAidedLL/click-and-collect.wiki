@@ -57,3 +57,8 @@ _Not all sequents below are provable!_
 42. [!A⊗!B ⊢ !(A&B)](https://click-and-collect.linear-logic.org/?s=%21A*%21B+%7C-+%21%28A%26B%29)
 43. [?A⅋?B ⊢ ?(A⊕B)](https://click-and-collect.linear-logic.org/?s=%3FA%7C%3FB+%7C-+%3F%28A%2BB%29)
 
+# Cut Elimination
+
+## Key cases
+
+* [⊗/⅋](https://click-and-collect.linear-logic.org/?s=%E2%8A%A2+%CE%93%2C+%CE%94%2C+%CE%A3&proofTransformation=1&p=XQAAgAD%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwA9iIoHZADSvL4AO2WnajJ4cSZ3uOM1Jm1oajsTKyplYJRzl9eyXig67oHQyYTsldG6YZbhW3kJVBZ46aBAM2u0WKhYWylk9Da8HJ7I3QRShhMy92zt6XL8T%2Fuszls%2BLW8DU4noleVb%2BUJnE6XbwlM1g81llaHLbBQHt64XslrMPSy4y%2BZ%2B6puOkcrcEWl0%2BjL3%2BTDlbdIcJA5FTq%2BhodYGY%2F7%2Bd0DmM5Jdkm%2FXktSq6HYSdhN7UaB20C2IRB63gmyq1ZZOtMtjmMPG2qYwtwaeicU5vM6Pp0RVmR3uBFGhcs1kVhgH29ErJjTb74fMRp9br6ZK5kQnF9ahrwlm5xi5kOPXHUHxRValYVMx%2FSpFQANYDXgKueJAvUEFhwz%2FUjzDAA%3D%3D)
