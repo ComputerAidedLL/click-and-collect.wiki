@@ -66,6 +66,8 @@
 * [!⊤ ⊢ 1](https://click-and-collect.linear-logic.org/?s=%21%E2%8A%A4+%E2%8A%A2+1) ≈ [⊥ ⊢ ?0](https://click-and-collect.linear-logic.org/?s=%E2%8A%A5+%E2%8A%A2+%3F0) (unit exponential isomorphism)
 * [1 ⊢ !⊤](https://click-and-collect.linear-logic.org/?s=1+%E2%8A%A2+%21%E2%8A%A4) ≈ [?0 ⊢ ⊥](https://click-and-collect.linear-logic.org/?s=%3F0+%E2%8A%A2+%E2%8A%A5) (unit exponential isomorphism)
 * [!A⊗!B ⊢ !(!A&amp;!B)](https://click-and-collect.linear-logic.org/?s=%21A%E2%8A%97%21B+%E2%8A%A2+%21%28%21A%26%21B%29) (Seely condition)
+* [A⊕B ⊢ !(A⊸X)⊸!(B⊸X)⊸X](https://click-and-collect.linear-logic.org/?s=A%E2%8A%95B+%E2%8A%A2+!(A%E2%8A%B8X)%E2%8A%B8!(B%E2%8A%B8X)%E2%8A%B8X) (pseudo second-order encoding)
+* [!(A⊸A⊕B)⊸!(B⊸A⊕B)⊸A⊕B ⊢ A⊕B](https://click-and-collect.linear-logic.org/?s=%21%28A%E2%8A%B8A%E2%8A%95B%29%E2%8A%B8%21%28B%E2%8A%B8A%E2%8A%95B%29%E2%8A%B8A%E2%8A%95B+%E2%8A%A2+A%E2%8A%95B) (pseudo second-order encoding)
 
 # Datatypes
 
