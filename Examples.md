@@ -51,6 +51,8 @@
 * [?(!A⊗!B) ⊢ ?!(A⊗B)](https://click-and-collect.linear-logic.org/?s=%3F%28%21A%E2%8A%97%21B%29+%E2%8A%A2+%3F%21%28A%E2%8A%97B%29) ≈ [!?(A⅋B) ⊢ !(?A⅋?B)](https://click-and-collect.linear-logic.org/?s=%21%3F%28A%E2%85%8BB%29+%E2%8A%A2+%21%28%3FA%E2%85%8B%3FB%29)
 * [!?!A⊗!?!B ⊢ !?!(A⊗B)](https://click-and-collect.linear-logic.org/?s=%21%3F%21A%E2%8A%97%21%3F%21B+%E2%8A%A2+%21%3F%21%28A%E2%8A%97B%29) ≈ [?!?(A⅋B) ⊢ ?!?A⅋?!?B](https://click-and-collect.linear-logic.org/?s=%3F%21%3F%28A%E2%85%8BB%29+%E2%8A%A2+%3F%21%3FA%E2%85%8B%3F%21%3FB)
 * [1 ⊢ !?1](https://click-and-collect.linear-logic.org/?s=1+%E2%8A%A2+%21%3F1) ≈ [?!⊥ ⊢ ⊥](https://click-and-collect.linear-logic.org/?s=%3F%21%E2%8A%A5+%E2%8A%A2+%E2%8A%A5)
+* [1 ⊢ !(X^⅋X)](https://click-and-collect.linear-logic.org/?s=1+%E2%8A%A2+%21%28X%5E%E2%85%8BX%29) ≈ [?(X⊗X^) ⊢ ⊥](https://click-and-collect.linear-logic.org/?s=%3F%28X%E2%8A%97X%5E%29+%E2%8A%A2+%E2%8A%A5) (pseudo second-order encoding)
+* [!(X^⅋X) ⊢ 1](https://click-and-collect.linear-logic.org/?s=%21%28X%5E%E2%85%8BX%29+%E2%8A%A2+1) ≈ [⊥ ⊢ ?(X⊗X^)](https://click-and-collect.linear-logic.org/?s=%E2%8A%A5+%E2%8A%A2+%3F%28X%E2%8A%97X%5E%29) (pseudo second-order encoding)
 
 ## Exponential-Additive Interactions
 
