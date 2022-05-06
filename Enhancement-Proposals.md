@@ -60,3 +60,5 @@
     * [ ] _global focusing_: for complete proofs, generates a cut-free focused proof by rule commutations (this is atomic weapon applying almost all the other transformations)
   * [X] ***substitution***
     * click on an atomic formula: opens a pop-up asking for a formula and applies substitution everywhere in the proof
+  * [ ] ***rule commutations***: 2 buttons on (non-cut, non-ax) rules (active or not) to move the considered rule up or down
+  
