@@ -53,7 +53,7 @@
     * double-click on `↑`: eliminates the considered cut as well as all its residuals
     * _full cut elimination_: remove all cuts from the proof
   * [ ] ***reversing***
-    * [ ] click on a reversible connective (including `!` in `?`-context): applies the corresponding rule and do the corresponding reversing in the above proof (may require some axiom expansion steps, and modifying hypotheses as well)
+    * [X] click on a reversible connective (including `!` in `?`-context): applies the corresponding rule and do the corresponding reversing in the above proof (may require some axiom expansion steps, and modifying hypotheses as well)
     * [ ] double click on a reversible connective: applies recursively reversing on sub-formulas
   * [ ] ***focusing***
     * [ ] _local focusing_: click on a positive connective ~~attracts as many positive rules as possible to it~~ push it up as much as possible
