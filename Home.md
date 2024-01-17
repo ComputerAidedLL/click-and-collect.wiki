@@ -24,7 +24,7 @@
 ## Other directions
 
 * [ ] two-sided sequent calculus
-* [ ] intuitionistic linear logic
+* [ ] intuitionistic linear logic (click on a comma to apply right-hand side ⊗-rule)
 * [ ] other linear logic variants (ELL, SLL, LLL, etc.)
 * [ ] quantifiers ([issue #16](https://github.com/etiennecallies/click-and-collect/issues/16))
 * [ ] contexts as first-class objects ([issue #13](https://github.com/etiennecallies/click-and-collect/issues/13))
